@@ -1,0 +1,86 @@
+h1{
+    display: inline; font-style:italic; color: white; padding-left: 20px;
+}
+h2{
+    display: inline; font-style: italic; color: white;
+    padding-left: 63%; font-size: 15px;word-spacing: 15px;
+}
+div{
+    background-color: black; border-radius: 15px; 
+}
+h2:hover{
+    color: peachpuff;
+    cursor: pointer;
+}
+.four{
+    margin-top: 80px;
+    background-color: white;
+    text-align: center;
+}
+.five{
+    background-color: white;
+    padding-left: 20px;
+    padding-top: 10px;
+    display: inline-block;
+    width: 250px;
+    text-align: center;
+    margin-top: 95px;
+    border-style: solid;
+    border-color: black;
+}
+.six{
+    display: inline-block;
+    background-color: white;
+    border-style: solid;
+    margin-top: 80px;
+    width: 280px;
+    text-align: center;
+    padding-top: 10px;
+}
+.seven{
+    display: inline-block;
+    background-color: white;
+    border-style: solid;
+    width: 280px;
+    text-align: center;
+    padding: 10px;
+}
+.five,.six,.seven:hover{
+    color: black;
+    background-color: white;
+    cursor: pointer;
+}
+a:hover{
+    color: black;
+}
+.eight{
+    background-color: black;color: white;font-style: initial;text-align: center; margin-top: 100px;
+border-radius: 15px;}
+  .footer {
+      background-color: #111;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      font-family: Arial, sans-serif;
+    }
+
+    .footer p {
+      margin: 0;
+      font-size: 16px;
+    }
+
+    .footer h3 {
+      margin-top: 8px;
+      font-size: 20px;
+      letter-spacing: 1px;
+      display: inline-block;
+    }
+
+    /* Icon styling */
+    .footer i {
+      margin-left: 10px;     /* space between text and icon */
+      font-size: 22px;       /* icon size */
+      color: white;          /* default color */
+      cursor: pointer;
+      transition: 0.3s ease;
+    }
